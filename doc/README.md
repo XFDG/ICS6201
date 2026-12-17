@@ -6,7 +6,7 @@
 
 | 版本 | 可编辑文本 | Word | PDF |
 | --- | --- | --- | --- |
-| 中文综合版 | [Markdown](冯浩然_AiInfra香港中文大学_15024999885.md) | [Word（旧版）](冯浩然_AiInfra香港中文大学_15024999885.docx) | [PDF](冯浩然_AiInfra香港中文大学_15024999885.pdf) |
+| 中文综合版 | [Markdown](冯浩然_AiInfra香港中文大学_15024999885.md) | [Word](冯浩然_AiInfra香港中文大学_15024999885.docx) | [PDF](冯浩然_AiInfra香港中文大学_15024999885.pdf) |
 | 推理优化版 | — | [Word](冯浩然_AIInfra中文简历_推理优化版.docx) | [PDF](冯浩然_AIInfra中文简历_推理优化版.pdf) |
 | 训练优化版 | — | [Word](冯浩然_AIInfra中文简历_训练优化版.docx) | [PDF](冯浩然_AIInfra中文简历_训练优化版.pdf) |
 | 英文版 | — | [Word](Haoran_Feng_AIInfra_Resume.docx) | [PDF](Haoran_Feng_AIInfra_Resume.pdf) |
